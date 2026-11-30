@@ -19,7 +19,7 @@
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<h4>Back-end & APIs</h4>
+<h4>Back-end & Runtimes</h4>
 <img src="https://skillicons.dev/icons?i=nodejs,bun,elysia,dotnet&perline=6" alt="Node.js, Bun, Elysia, .NET" /><br /><br />
 <img src="https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white" alt="Hono" /> <img src="https://img.shields.io/badge/Axum-000000?style=flat-square&logo=rust&logoColor=white" alt="Axum" />
 </td>
@@ -38,7 +38,7 @@
 <td width="50%" align="center" valign="top">
 <h4>ORMs & Auth</h4>
 <img src="https://skillicons.dev/icons?i=prisma&perline=6" alt="Prisma" /><br /><br />
-<img src="https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=000" alt="Drizzle" /> <img src="https://img.shields.io/badge/Better%20Auth-000000?style=flat-square&logo=betterauth&logoColor=white" alt="Better Auth" />
+<img src="https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=000" alt="Drizzle" /> <img src="https://img.shields.io/badge/SQLx-000000?style=flat-square&logo=rust&logoColor=white" alt="SQLx" /> <img src="https://img.shields.io/badge/Better%20Auth-000000?style=flat-square&logo=betterauth&logoColor=white" alt="Better Auth" />
 </td>
 </tr>
 <tr>
